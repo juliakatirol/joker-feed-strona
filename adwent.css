@@ -44,3 +44,56 @@ body {
 .download-button:hover {
   background-color: #eeeeee;
 }
+
+.calendar-section {
+  margin-top: 70px;
+  padding-bottom: 50px;
+}
+
+.calendar-section h2 {
+  font-size: 32px;
+  color: black;
+}
+
+.calendar-section p {
+  color: #555;
+}
+
+#giftTitle {
+  margin: 35px 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.advent-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+}
+
+.advent-day {
+  aspect-ratio: 1;
+  background: white;
+  border: 1px solid black;
+  border-radius: 10px;
+
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: bold;
+  color: black;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.advent-day:hover {
+  background: #dedede;
+  transform: translateY(-5px);
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 700px) {
+  .advent-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
