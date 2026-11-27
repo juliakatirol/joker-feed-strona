@@ -31,9 +31,9 @@ for (let day = 1; day <= 24; day++) {
 
       alert(
         "HO HO HOLD ON! 🎅\n\n" +
-        "Nice try, you sneaky little elf!\n" +
+        "Nice try, you sneaky little elf\n" +
         "Santa hasn't unlocked this present yet.\n\n" +
-        "Come back on December " + day + "!"
+        "Come back on December " + day 
       );
 
       return;
@@ -44,13 +44,13 @@ for (let day = 1; day <= 24; day++) {
     // Prezent jeszcze nie został dodany
     if (!gift) {
       giftTitle.textContent =
-        "DAY " + day + " — Your surprise is being prepared! 🎁";
+        "DAY " + day + " Your surprise is being prepared 🎁";
       return;
     }
 
     // Pokazujemy nazwę prezentu
     giftTitle.textContent =
-      "DAY " + day + " — " + gift.name;
+      "DAY " + day + gift.name;
 
     // Pobieramy produkt
     const link = document.createElement("a");
