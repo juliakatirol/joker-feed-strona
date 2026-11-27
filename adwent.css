@@ -1,9 +1,15 @@
 body {
   margin: 0;
-  background: #1b1920;
+  
   font-family: Georgia, serif;
-  color: #e5c685;
+  
   text-align: center;
+  background: linear-gradient(
+  to bottom,
+  #ffffff 0%,
+  #e2e2e2 0%,
+  #f2f2f2 45%,
+  rgba(0, 0, 0, 0.2) 100%);
 }
 
 .advent {
@@ -23,9 +29,18 @@ body {
   display: inline-block;
   margin-top: 25px;
   padding: 15px 35px;
-  background: #c6a46b;
-  color: #171717;
+
+  background-color: white;
+  color: black;
+  border: 1px solid black;
+
   text-decoration: none;
   border-radius: 6px;
   font-weight: bold;
+
+  transition: background-color 0.2s ease;
+}
+
+.download-button:hover {
+  background-color: #eeeeee;
 }
