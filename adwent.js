@@ -5,7 +5,7 @@ const giftTitle = document.querySelector("#giftTitle");
 const gifts = {
   1: {
     name: "Reindeer Antlers to Kick Off Christmas!",
-    file: "adwent/rogi-renifera.png"
+    file: "adwent/1.png"
   },
 
   2: {
