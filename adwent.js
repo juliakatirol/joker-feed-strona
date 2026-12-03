@@ -30,7 +30,7 @@ const gifts = {
 
   6: {
     name: "Nazwa trzeciego prezentu",
-    file: "adwent/6.rar"
+    file: "adwent/6.zip"
   }
 
 };
