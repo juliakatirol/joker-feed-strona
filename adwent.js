@@ -4,32 +4,32 @@ const giftTitle = document.querySelector("#giftTitle");
 // Tutaj dodajesz swoje prezenty
 const gifts = {
   1: {
-    name: "Reindeer Antlers to Kick Off Christmas!",
+    name: "Reindeer Antlers to START Christmas",
     file: "adwent/1.png"
   },
 
   2: {
-    name: "Nazwa drugiego prezentu",
+    name: "NAKLEJKA LOGA SKLEPU",
     file: "adwent/2.png"
   },
 
   3: {
-    name: "Nazwa trzeciego prezentu",
+    name: "MGIEŁKA ROZMIARU AMPUŁKI O ZAPACHU PIERNIKA",
     file: "adwent/3.png"
   },
 
   4: {
-    name: "Nazwa trzeciego prezentu",
+    name: "MGIEŁKA ROZMIARU AMPUŁKI O ZAPACHU CZEKOLADY",
     file: "adwent/4.png"
   },
 
   5: {
-    name: "Nazwa trzeciego prezentu",
+    name: "SMACZEK PIERNIK",
     file: "adwent/5.png"
   },
 
   6: {
-    name: "Nazwa trzeciego prezentu",
+    name: "BROKAT NA CAŁE CIAŁO, GRZYWĘ I OGONA DLA KONIA",
     file: "adwent/6.zip"
   }
 
