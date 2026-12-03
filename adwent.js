@@ -56,9 +56,8 @@ for (let day = 1; day <= 24; day++) {
     if (today < unlockDate) {
 
       alert(
-        "HO HO HOLD ON! 🎅\n\n" +
+        "HO HO HOLD ON 🎅\n\n" +
         "Nice try, you sneaky little elf\n" +
-        "Santa hasn't unlocked this present yet.\n\n" +
         "Come back on December " + day 
       );
 
