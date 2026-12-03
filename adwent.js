@@ -6,7 +6,33 @@ const gifts = {
   1: {
     name: "Reindeer Antlers to Kick Off Christmas!",
     file: "adwent/rogi-renifera.png"
+  },
+
+  2: {
+    name: "Nazwa drugiego prezentu",
+    file: "adwent/2.png"
+  },
+
+  3: {
+    name: "Nazwa trzeciego prezentu",
+    file: "adwent/3.png"
+  },
+
+  4: {
+    name: "Nazwa trzeciego prezentu",
+    file: "adwent/4.png"
+  },
+
+  5: {
+    name: "Nazwa trzeciego prezentu",
+    file: "adwent/5.png"
+  },
+
+  6: {
+    name: "Nazwa trzeciego prezentu",
+    file: "adwent/6.png"
   }
+
 };
 
 // Dzisiejsza data
