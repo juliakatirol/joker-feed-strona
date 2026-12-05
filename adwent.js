@@ -38,6 +38,26 @@ const gifts = {
     file: "adwent/7.zip"
   },
 
+  8: {
+    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    file: "adwent/9.zip"
+  },
+
+  9: {
+    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    file: "adwent/9.zip"
+  },
+
+  10: {
+    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    file: "adwent/10.zip"
+  },
+
+  11: {
+    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    file: "adwent/11.zip"
+  },
+
 };
 
 // Dzisiejsza data
