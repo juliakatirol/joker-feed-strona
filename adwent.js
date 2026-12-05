@@ -35,27 +35,32 @@ const gifts = {
 
   7: {
     name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
-    file: "adwent/7.zip"
+    file: "adwent/7.png"
   },
 
   8: {
     name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
-    file: "adwent/9.zip"
+    file: "adwent/9.png"
   },
 
   9: {
     name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
-    file: "adwent/9.zip"
+    file: "adwent/9.png"
   },
 
   10: {
     name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
-    file: "adwent/10.zip"
+    file: "adwent/10.png"
   },
 
   11: {
     name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
-    file: "adwent/11.zip"
+    file: "adwent/11.png"
+  },
+
+  12: {
+    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    file: "adwent/12.png"
   },
 
 };
