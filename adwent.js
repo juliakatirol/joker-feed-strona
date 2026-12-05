@@ -63,6 +63,16 @@ const gifts = {
     file: "adwent/12.png"
   },
 
+  13: {
+    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    file: "adwent/13.zip"
+  },
+
+  14: {
+    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    file: "adwent/14.png"
+  },
+
 };
 
 // Dzisiejsza data
