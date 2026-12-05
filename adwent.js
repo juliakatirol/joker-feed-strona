@@ -31,7 +31,12 @@ const gifts = {
   6: {
     name: "BROKAT NA CAŁE CIAŁO, GRZYWĘ I OGONA DLA KONIA",
     file: "adwent/6.zip"
-  }
+  },
+
+  7: {
+    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    file: "adwent/7.zip"
+  },
 
 };
 
