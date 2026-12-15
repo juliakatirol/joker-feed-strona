@@ -96,7 +96,7 @@ const gifts = {
    19: {
     name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
     file: "adwent/19.png"
-  },
+  }
 
 };
 
