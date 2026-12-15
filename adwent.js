@@ -39,63 +39,68 @@ const gifts = {
   },
 
   8: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "OLEJ NA KOPYTA",
     file: "adwent/9.png"
   },
 
   9: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "MASEŁKO DLA KONIA",
     file: "adwent/9.png"
   },
 
   10: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "SZAMPON O ZAPACHU MANDARYNEK",
     file: "adwent/10.png"
   },
 
   11: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "ODŻYWKA O ZAPACHU MANDARYNEK",
     file: "adwent/11.png"
   },
 
   12: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "PĄCZEK SMACZEK O SMAKU MARCHEWKI",
     file: "adwent/12.png"
   },
 
   13: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "KUBEK DLA JEŹDŹCA",
     file: "adwent/13.zip"
   },
 
   14: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "PĄCZEK SMACZEK O SMAKU BURAKA",
     file: "adwent/14.png"
   },
 
    15: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "BON ZAKUPOWY 50 JS",
     file: "adwent/15.png"
   },
 
    16: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "PREPARAT DO PRANIA WEŁNY OWCZEJ",
     file: "adwent/16.png"
   },
 
    17: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "MGIEŁKA ZAPACHOWA LUKRECJA",
     file: "adwent/17.png"
   },
 
    18: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "SMACZEK SANRIO",
     file: "adwent/18.png"
   },
 
    19: {
-    name: "SMACZEK ZIOŁOWY ROZGWIAZDA",
+    name: "SMACZEK SERCE",
     file: "adwent/19.png"
+  },
+
+   20: {
+    name: "ŁYŻKA DO PASZ ITP.",
+    file: "adwent/20.png"
   }
 
 };
